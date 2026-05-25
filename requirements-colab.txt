@@ -1,0 +1,12 @@
+# Extras for Google Colab that aren't in pyproject.toml.
+#
+# Colab already provides the notebook runtime, CUDA-enabled PyTorch,
+# NumPy, Pandas, Matplotlib, IPython, and tqdm.  The notebook installs
+# the package itself with `pip install -e .`.
+#
+# IMPORTANT: Do NOT pin packages that Colab provides internally
+# (IPython, NumPy, etc.) -- forcing upgrades breaks Colab's own
+# dependency graph (numba, google-colab, moviepy, etc.).
+
+einops>=0.8.0
+seaborn>=0.13.2
